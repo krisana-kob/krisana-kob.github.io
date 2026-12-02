@@ -11,9 +11,10 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* MSc in Data Science and Advanced Computing, United Kingdom, 2027 (expected)
+* PhD in Chemical Engineering, Saga University, Japan, 2018
+* MEng in Environmental Engineering, Kasetsart University, Thailand, 2014
+* BEng in Environmental Engineering, Kasetsart University, Thailand, 2012
 
 Work experience
 ======
